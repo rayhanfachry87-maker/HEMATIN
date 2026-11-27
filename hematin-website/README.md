@@ -1,24 +1,33 @@
-# HEMATIN — Smart Electricity Saving Advisor
+# HEMATIN v4 — UI Revisi Dosen
 
-Prototype web untuk tugas Kecerdasan Buatan: sistem rekomendasi penghematan energi listrik rumah tangga menggunakan pendekatan **rule-based system**.
+## Fitur utama
+- Login
+- Register
+- Lupa password
+- Dashboard
+- Perangkat
+- Rekomendasi
+- Logout dengan modal konfirmasi
+- Grafik konsumsi per perangkat
+- Penyimpanan data per akun di browser
 
-## Fitur yang berfungsi
-- Menambahkan dan menghapus perangkat listrik.
-- Menghitung estimasi konsumsi bulanan dengan rumus: daya (W) × jumlah × jam/hari × 30 ÷ 1000.
-- Mengestimasi biaya dari tarif Rp/kWh yang bisa diedit.
-- Menghasilkan rekomendasi berbasis aturan sederhana berdasarkan durasi, daya, dan kategori nama perangkat.
-- Menampilkan simulasi biaya/konsumsi sebelum dan sesudah pengurangan pemakaian.
-- Memuat data contoh untuk demo.
+## Perubahan revisi
+1. Tampilan diperjelas dan dibuat lebih rapi.
+2. Bagian kartu dataset pada halaman Perangkat dihilangkan.
+3. Konsumsi per perangkat di Dashboard diubah menjadi grafik batang visual.
+4. Logout dibuat lebih jelas dengan tombol khusus dan pop-up konfirmasi.
+5. Daftar perangkat tetap memakai dataset internal dari `data/perangkat.js`, tetapi bagian informasinya tidak ditampilkan di halaman.
 
 ## Cara menjalankan
-1. Ekstrak ZIP.
-2. Buka folder `hematin-website`.
-3. Buka `index.html` di browser atau gunakan Live Server di VS Code.
-4. Tidak perlu install dependency. Google Fonts butuh internet, tetapi website tetap berjalan dengan font fallback.
+1. Ekstrak file ZIP.
+2. Buka folder `hematin-website` di VS Code.
+3. Pasang ekstensi Live Server.
+4. Klik kanan `index.html`.
+5. Pilih **Open with Live Server**.
 
-## Catatan akademik
-- Ini prototipe demonstrasi rule-based, bukan AI generatif dan bukan pengukuran meter listrik aktual.
-- Tarif awal Rp1.444,70/kWh hanya nilai contoh. Ubah sesuai tarif pada tagihan pengguna.
-- Estimasi penghematan merupakan ilustrasi dari aturan sederhana, bukan jaminan pengurangan tagihan.
-- Data tidak dikirim ke server; penghitungan dilakukan di browser. Data perangkat tidak disimpan setelah halaman dimuat ulang.
-- Lengkapi laporan proyek dengan aturan, skenario uji, dan hasil pengujian sesuai implementasi final.
+## Catatan
+Sistem login pada versi ini masih berupa prototipe frontend:
+- akun disimpan pada browser (LocalStorage),
+- password di-hash SHA-256,
+- lupa password adalah simulasi lokal,
+- belum menggunakan backend / database server.
